@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Bence 👋
 
-<!--
-**141SimonRiley/141SimonRiley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in IT at Magyar Telekom and study Computer Science Engineering.
+My main interest is networking and systems engineering.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Road_to_CCNA_HUN](https://github.com/141SimonRiley/Road_to_CCNA_HUN)**: CCNA notes and labs in Hungarian, free for anyone to use.
+
+## Tools
+
+Cisco IOS · Packet Tracer · Git
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/bence-horv%C3%A1th-806a1a279/)
