@@ -5,7 +5,7 @@ My main interest is networking and systems engineering.
 
 ## Featured project
 
-**[Road_to_CCNA_HUN](https://github.com/141SimonRiley/Road_to_CCNA_HUN)**: CCNA notes and labs in Hungarian, free for anyone to use.
+**[road-to-ccna](https://github.com/141SimonRiley/road-to-ccna)**: CCNA notes and labs in Hungarian, free for anyone to use.
 
 ## Tools
 
